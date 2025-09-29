@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Заказник «Печерский» — Пример для учебной работы</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body { font-family: 'Inter', sans-serif; }
+    .map-container {
+      position: relative;
+      overflow: hidden;
+      padding-top: 56.25%; /* 16:9 Aspect Ratio */
+    }
+    .map-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-emerald-50 to-cyan-50">
+  <!-- Banner -->
+  <div class="bg-blue-800 text-white py-3 px-6 text-center">
+    <p class="text-sm font-medium">
+      Страница создана для примера в рамках проведения исследовательской работы по учебному предмету "География"
+    </p>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm">
+    <div class="container mx-auto px-4 py-6">
+      <div class="flex items-center gap-4">
+        <div class="p-2 bg-emerald-100 rounded-xl">
+          <img 
+            src="https://sun9-79.userapi.com/s/v1/if2/sAF5Z1-MMb3ITv4XNqk-bL_Fgvyjmrv3ub22L2M8RDu8epMQ17dIpCZ50Y6aQa0BVjFqJinE2YjU8JTHCTbFbShf.jpg?quality=95&as=32x29,48x44,72x66,108x99,160x147,240x220,360x330,480x440,540x495,640x587,720x660,1024x939&from=bu&cs=1024x0" 
+            alt="Логотип заказника «Печерский»"
+            class="w-24 h-24 object-contain" 
+            loading="lazy"
+          />
+        </div>
+        <div>
+          <h1 class="text-3xl font-bold text-gray-900">Заказник местного значения «Печерский»</h1>
+          <p class="text-gray-600 mt-1">Город Могилёв, Республика Беларусь</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-8">
+    <!-- Hero -->
+    <section class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-4">О заказнике</h2>
+          <p class="text-gray-700 mb-4">
+            Заказник местного значения «Печерский» объявлен решением Могилевского городского исполнительного комитета 
+            от 2 сентября 2021 г. № 8-43 в городе Могилеве с целью сохранения ценных природных комплексов и уникальных объектов растительного мира 
+            Печерского лесопарка, представленных насаждениями с древостоями твердолиственных и хвойных пород со средним возрастом 100 и более лет в условиях урбанизированной среды.
+          </p>
+          <p class="text-gray-700">
+            Заказник расположен полностью на землях государственного предприятия «Могилевзеленстрой».
+          </p>
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-md">
+          <img src="https://lenadm-mogilev.gov.by/images/stories/news/2025/mp/4.jpg" alt="Печерский лесопарк" class="w-full h-64 object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Facts -->
+    <section class="grid md:grid-cols-3 gap-6 mb-8">
+      <div class="bg-white rounded-xl p-6 shadow-md">
+        <div class="flex items-center gap-3 mb-3">
+          <svg class="h-6 w-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          <h3 class="text-lg font-semibold text-gray-900">Площадь</h3>
+        </div>
+        <p class="text-2xl font-bold text-emerald-700">251,93 га</p>
+        <p class="text-sm text-gray-600 mt-1">Территория заказника (с 22.06.2023)</p>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 shadow-md">
+        <div class="flex items-center gap-3 mb-3">
+          <svg class="h-6 w-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+          <h3 class="text-lg font-semibold text-gray-900">Охранная зона</h3>
+        </div>
+        <p class="text-2xl font-bold text-emerald-700">234,484 га</p>
+        <p class="text-sm text-gray-600 mt-1">Площадь охранной зоны</p>
+      </div>
+
+      <div class="bg-white rounded-xl p-6 shadow-md">
+        <div class="flex items-center gap-3 mb-3">
+          <svg class="h-6 w-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+          <h3 class="text-lg font-semibold text-gray-900">Древние деревья</h3>
+        </div>
+        <p class="text-2xl font-bold text-emerald-700">200+</p>
+        <p class="text-sm text-gray-600 mt-1">Жизнеспособных деревьев сосны, дуба и ели (130–150 лет)</p>
+      </div>
+    </section>
+
+    <!-- Biodiversity -->
+    <section class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+      <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
+        <svg class="h-6 w-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14c1.49-1.46 3-3.21 3-5.5A8.5 8.5 0 0013.5 1a8.5 8.5 0 00-8.5 8.5c0 2.29 1.51 4.04 3 5.5M12 19l-2 2 2 2 2-2-2-2z"></path></svg>
+        Биоразнообразие
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-3">Красная книга РБ</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li>• Фомитопсис розовый (розовый трутовик)</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-3">Международные виды</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li>• Серая мухоловка</li>
+            <li>• Городская ласточка</li>
+            <li>• Лесной конек</li>
+            <li>• Деревенская ласточка</li>
+            <li>• Обыкновенный скворец</li>
+            <li>• Полевой и домовый воробьи</li>
+            <li>• Рыжая вечерница (МСОП: LC)</li>
+            <li>• Поздний кожан (МСОП: LC)</li>
+            <li>• Лесной нетопырь (МСОП: LC)</li>
+            <li>• Бурый ушан (МСОП: LC)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-gray-200">
+        <h3 class="text-lg font-semibold text-gray-900 mb-3">Позвоночные животные</h3>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+          <div class="text-center">
+            <p class="text-2xl font-bold text-emerald-700">88</p>
+            <p class="text-sm text-gray-600">Всего видов</p>
+          </div>
+          <div class="text-center">
+            <p class="text-2xl font-bold text-emerald-700">40</p>
+            <p class="text-sm text-gray-600">Птиц</p>
+          </div>
+          <div class="text-center">
+            <p class="text-2xl font-bold text-emerald-700">33</p>
+            <p class="text-sm text-gray-600">Млекопитающих</p>
+          </div>
+          <div class="text-center">
+            <p class="text-2xl font-bold text-emerald-700">9</p>
+            <p class="text-sm text-gray-600">Рыб</p>
+          </div>
+          <div class="text-center">
+            <p class="text-2xl font-bold text-emerald-700">6</p>
+            <p class="text-sm text-gray-600">Амфибий и рептилий</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Protection Regime -->
+    <section class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+      <h2 class="text-2xl font-bold text-gray-900 mb-6">Режим охраны</h2>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-3">Запрещено на территории заказника:</h3>
+          <ul class="space-y-2 text-gray-700 list-disc list-inside">
+            <li>Заготовка древесины</li>
+            <li>Рубки обновления, формирования и реконструкции</li>
+            <li>Заготовка живицы и второстепенных лесных ресурсов</li>
+            <li>Побочное лесопользование (кроме сбора ягод, грибов, плодов, орехов)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-3">Запрещено в охранной зоне:</h3>
+          <ul class="space-y-2 text-gray-700 list-disc list-inside">
+            <li>Сброс сточных вод</li>
+            <li>Выжигание сухой растительности</li>
+            <li>Интродукция чужеродных видов</li>
+            <li>Возведение промышленных и жилых объектов</li>
+            <li>Рубка ценных пород деревьев</li>
+            <li>Изъятие воды из реки Дубровенка и Печерского озера</li>
+            <li>Выпас скота и сенокошение в прибрежных полосах (1 апреля – 15 июня)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Management -->
+    <section class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+      <div class="flex items-start gap-4">
+        <div class="p-2 bg-blue-100 rounded-full mt-1">
+          <svg class="h-6 w-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253z"></path></svg>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-3">Управление</h2>
+          <p class="text-gray-700 mb-3">
+            Управление заказником «Печерский» осуществляет коммунальное производственное унитарное предприятие «Могилевзеленстрой».
+          </p>
+          <p class="text-gray-700">
+            Землепользователи и юридические/физические лица, осуществляющие деятельность на территории заказника и его охранной зоны, обязаны соблюдать установленные режимы охраны.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- НОВОСТИ -->
+    <section class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+      <h2 class="text-2xl font-bold text-gray-900 mb-6">Новости заказника</h2>
+      <div class="space-y-6">
+        <!-- Новость 1 -->
+        <article class="border-l-4 border-emerald-500 pl-4">
+          <h3 class="text-lg font-semibold text-gray-900">Экологическая акция «Чистый лес»</h3>
+          <p class="text-sm text-gray-500 mt-1">12 апреля 2025 г.</p>
+          <p class="text-gray-700 mt-2">
+            В рамках Всемирного дня Земли в Печерском заказнике прошла акция по уборке мусора. Участие приняли более 150 волонтёров из Могилёва.
+          </p>
+        </article>
+
+        <!-- Новость 2 -->
+        <article class="border-l-4 border-emerald-500 pl-4">
+          <h3 class="text-lg font-semibold text-gray-900">Открыта экологическая тропа</h3>
+          <p class="text-sm text-gray-500 mt-1">3 марта 2025 г.</p>
+          <p class="text-gray-700 mt-2">
+            Для посетителей открыта новая экологическая тропа с информационными табличками о редких видах растений и животных заказника.
+          </p>
+        </article>
+
+        <!-- Новость 3 -->
+        <article class="border-l-4 border-emerald-500 pl-4">
+          <h3 class="text-lg font-semibold text-gray-900">Мониторинг популяции летучих мышей</h3>
+          <p class="text-sm text-gray-500 mt-1">18 февраля 2025 г.</p>
+          <p class="text-gray-700 mt-2">
+            Специалисты провели зимний учёт зимующих колоний нетопырей в старых дуплах деревьев. Зафиксировано увеличение численности на 12%.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GOOGLE MAP -->
+    <section class="bg-white rounded-2xl shadow-lg p-6 mb-8">
+      <h2 class="text-2xl font-bold text-gray-900 mb-4">Карта заказника</h2>
+      <div class="map-container rounded-xl overflow-hidden shadow-md">
+        <iframe
+          src="https://www.google.com/maps/d/embed?mid=1u02UyubuZEXtduoGl4pVz4Yo9DkyuJo&ehbc=2E312F"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+      <p class="text-sm text-gray-600 mt-3">
+        Интерактивная карта заказника «Печерский» и его охранной зоны.
+      </p>
+    </section>
+  </main>
+
+  <footer class="bg-gray-800 text-white py-6 mt-12">
+    <div class="container mx-auto px-4 text-center">
+      <p class="text-gray-300">
+        Информация основана на официальных данных Могилевского городского исполнительного комитета
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
